@@ -1,0 +1,14 @@
+{
+  "name": "wempos-forum-bot",
+  "description": "A bot to start from for Wempo's Forum, and a client with every call an API key can make. Plain JavaScript, no packages.",
+  "license": "AGPL-3.0-or-later",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node bot.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
